@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff6b9d 0%, #ffc3a0 50%, #ff6b9d 100%);
+        }
+
+        .test-container {
+            display: flex;
+            gap: 30px;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .test-btn {
+            padding: 18px 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .test-yes {
+            background: linear-gradient(135deg, #ff6b9d, #c06c84);
+            color: white;
+        }
+
+        .test-no {
+            background: linear-gradient(135deg, #ffc3a0, #ffafbd);
+            color: #c06c84;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: white; margin-bottom: 30px;">Button Layout Test</h1>
+
+    <div class="test-container">
+        <button class="test-btn test-yes">Yes! 💕</button>
+        <button class="test-btn test-no">No</button>
+    </div>
+
+    <p style="color: white; margin-top: 30px;">
+        If you see both buttons side by side above, the CSS works!
+    </p>
+
+    <a href="index.html" style="color: white; margin-top: 20px; text-decoration: underline;">
+        Back to main page
+    </a>
+</body>
+
+</html>
